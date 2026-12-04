@@ -44,9 +44,10 @@ h1 {
   max-width: 720px;
   font-size: clamp(30px, 4vw, 46px);
   line-height: 1.15;
+  
 }
-.titulo-destque {
-  color: var(--azul);
+.app__titulo-destaque {
+  color: #3357f5;
   font-weight: 800;
 }
 .introducao {
@@ -71,7 +72,7 @@ p {
 }
 .painel {
   padding: 24px;
-  background: #fff;
+  background: #ffffff;
   border: 1px solid var(--borda);
   border-radius: 18px;
 }
@@ -122,8 +123,13 @@ textarea:focus-visible {
   font-size: 14px;
 }
 .cartoes {
-  display: flex;
-  flex-wrap: nowrap;
+  width: 55rem;
+    margin: 0 auto;
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 4rem 0;
+    flex-wrap: wrap;
   /* A COMPLETAR: organização, alinhamento e espaçamento conforme o enunciado. */
 }
 .cartao {
